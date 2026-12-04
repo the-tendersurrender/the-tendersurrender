@@ -1,5 +1,6 @@
 <div align="center">
 
+### this definitely looks real funny on mobile sorry bout that
 ### " RAISE YOUR HANDS TO YOUR BREAST AND DO YOUR BEST TO EXPECT DEATH "
 
 <img width="900" height="30" alt="image" src="https://github.com/user-attachments/assets/cf149706-e4a3-4a58-ad3e-d49f02e69f02" />
